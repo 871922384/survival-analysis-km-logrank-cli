@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "survival-analysis-km-logrank-cli"
+version = "1.0.0"
+description = "Zero-dependency Python library and CLI for clinical survival analysis: Kaplan-Meier with Greenwood and log-log intervals, log-rank/Breslow/Tarone-Ware tests, Cox proportional hazards with Harrell's C-index, RMST, and built-in deterministic SVG KM curves with a number-at-risk table."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "survival-analysis-km-logrank-cli contributors" }]
+keywords = [
+    "survival-analysis",
+    "kaplan-meier",
+    "cox-regression",
+    "log-rank",
+    "rmst",
+    "biostatistics",
+    "clinical-research",
+    "c-index",
+    "greenwood",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Healthcare Industry",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["build>=1.0", "twine>=5.0"]
+
+[project.scripts]
+surv-calc = "surv_calc.cli:main"
+
+[project.urls]
+Homepage = "https://global.jikeyan.cn/en/"
+Repository = "https://github.com/871922384/survival-analysis-km-logrank-cli"
+Issues = "https://github.com/871922384/survival-analysis-km-logrank-cli/issues"
+Changelog = "https://github.com/871922384/survival-analysis-km-logrank-cli/releases"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+surv_calc = ["py.typed"]

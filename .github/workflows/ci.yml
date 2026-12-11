@@ -1,0 +1,82 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: tests (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e .
+
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: CLI smoke test
+        run: |
+          surv-calc --version
+          surv-calc km data/demo_trial.csv --landmarks 12,24,36 --quiet --json -
+          surv-calc logrank data/demo_trial.csv --quiet
+          surv-calc cox data/demo_trial.csv --covariates age,stage --quiet
+          surv-calc rmst data/demo_trial.csv --tau 24 --quiet
+
+  determinism:
+    name: SVG is byte-stable
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild gallery and require no diff
+        run: |
+          python3 scripts/make_demo_data.py
+          python3 scripts/make_gallery.py
+          git diff --exit-code -- data/ gallery/
+          echo "SVG and data regenerate byte-identically."
+
+  package:
+    name: build wheel and install it clean
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build
+        run: |
+          python -m pip install --upgrade pip build
+          python -m build
+      - name: Install the wheel into a fresh environment
+        run: |
+          python -m venv /tmp/clean
+          /tmp/clean/bin/python -m pip install --upgrade pip
+          /tmp/clean/bin/python -m pip install dist/*.whl
+          /tmp/clean/bin/surv-calc --version
+          /tmp/clean/bin/surv-calc rmst data/demo_trial.csv --tau 24
+          /tmp/clean/bin/python -c "import surv_calc; print(surv_calc.__version__)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/*

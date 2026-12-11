@@ -1,0 +1,118 @@
+cff-version: 1.2.0
+message: "If this library contributes to published work, please cite it using the metadata below."
+title: "survival-analysis-km-logrank-cli: zero-dependency clinical survival analysis in Python"
+abstract: >-
+  A pure standard-library Python package and command line tool implementing the
+  Kaplan-Meier product-limit estimator with Greenwood standard errors and
+  log-log confidence intervals, the log-rank / Gehan-Breslow / Tarone-Ware /
+  Peto-Peto test family, Cox proportional hazards regression with Breslow ties
+  and Harrell's concordance index, and restricted mean survival time. Every
+  estimator is validated numerically against R's survival package, and the
+  package renders publication-quality Kaplan-Meier figures as deterministic
+  self-contained SVG with a number-at-risk table.
+type: software
+license: MIT
+repository-code: "https://github.com/871922384/survival-analysis-km-logrank-cli"
+url: "https://github.com/871922384/survival-analysis-km-logrank-cli"
+version: "1.0.0"
+date-released: "2026-12-12"
+keywords:
+  - survival analysis
+  - Kaplan-Meier
+  - Cox proportional hazards
+  - log-rank test
+  - restricted mean survival time
+  - concordance index
+  - biostatistics
+  - clinical research
+  - reproducible research
+authors:
+  - name: "survival-analysis-km-logrank-cli contributors"
+references:
+  - type: article
+    title: "Nonparametric estimation from incomplete observations"
+    authors: ["Kaplan, E. L.", "Meier, P."]
+    journal: "Journal of the American Statistical Association"
+    volume: 53
+    issue: 282
+    start: 457
+    end: 481
+    year: 1958
+  - type: article
+    title: "Statistical aspects of the analysis of data from retrospective studies of disease"
+    authors: ["Mantel, N.", "Haenszel, W."]
+    journal: "Journal of the National Cancer Institute"
+    volume: 22
+    issue: 4
+    start: 719
+    end: 748
+    year: 1959
+  - type: article
+    title: "Regression models and life-tables"
+    authors: ["Cox, D. R."]
+    journal: "Journal of the Royal Statistical Society: Series B"
+    volume: 34
+    issue: 2
+    start: 187
+    end: 220
+    year: 1972
+  - type: article
+    title: "A generalized Wilcoxon test for comparing arbitrarily singly-censored samples"
+    authors: ["Gehan, E. A."]
+    journal: "Biometrika"
+    volume: 52
+    issue: "1-2"
+    start: 203
+    end: 223
+    year: 1965
+  - type: article
+    title: "A generalized Kruskal-Wallis test for comparing K samples subject to unequal patterns of censorship"
+    authors: ["Breslow, N."]
+    journal: "Biometrika"
+    volume: 57
+    issue: 3
+    start: 579
+    end: 594
+    year: 1970
+  - type: article
+    title: "Asymptotically efficient rank invariant test procedures"
+    authors: ["Peto, R.", "Peto, J."]
+    journal: "Journal of the Royal Statistical Society: Series A"
+    volume: 135
+    issue: 2
+    start: 185
+    end: 207
+    year: 1972
+  - type: article
+    title: "On distribution-free tests for equality of survival distributions"
+    authors: ["Tarone, R. E.", "Ware, J."]
+    journal: "Biometrika"
+    volume: 64
+    issue: 1
+    start: 156
+    end: 160
+    year: 1977
+  - type: article
+    title: "A confidence interval for the median survival time"
+    authors: ["Brookmeyer, R.", "Crowley, J."]
+    journal: "Biometrics"
+    volume: 38
+    issue: 1
+    start: 29
+    end: 41
+    year: 1982
+  - type: article
+    title: "Evaluating the yield of medical tests"
+    authors: ["Harrell, F. E.", "Lee, K. L.", "Mark, D. B."]
+    journal: "JAMA"
+    volume: 247
+    issue: 18
+    start: 2543
+    end: 2546
+    year: 1982
+  - type: book
+    title: "Survival Analysis: Techniques for Censored and Truncated Data"
+    authors: ["Klein, J. P.", "Moeschberger, M. L."]
+    publisher: "Springer"
+    edition: 2
+    year: 2003

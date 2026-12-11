@@ -1,0 +1,257 @@
+{
+  "source": "https://jikeyan.cn/sitemap.xml",
+  "verified_against": "dist/jikeyan/sitemap-1.xml, sitemap-2.xml, sitemap-3.xml",
+  "note": "Every URL below was matched byte-for-byte against the generated sitemap files. Nothing is inferred or invented.",
+  "groups": [
+    {
+      "topic": "核心概念与方法页（简体中文，jikeyan.cn 根路径）",
+      "links": [
+        {
+          "label": "Kaplan-Meier 生存曲线",
+          "url": "https://jikeyan.cn/glossary/kaplan-meier/"
+        },
+        {
+          "label": "Cox 比例风险模型",
+          "url": "https://jikeyan.cn/glossary/cox-proportional-hazards/"
+        },
+        {
+          "label": "Log-Rank 检验",
+          "url": "https://jikeyan.cn/glossary/log-rank-test/"
+        },
+        {
+          "label": "风险比 Hazard Ratio",
+          "url": "https://jikeyan.cn/glossary/hazard-ratio/"
+        },
+        {
+          "label": "中位生存期",
+          "url": "https://jikeyan.cn/glossary/survival-median/"
+        },
+        {
+          "label": "C-index 一致性指数",
+          "url": "https://jikeyan.cn/glossary/c-index/"
+        },
+        {
+          "label": "Schoenfeld 残差（PH 假定）",
+          "url": "https://jikeyan.cn/glossary/schoenfeld-residuals/"
+        },
+        {
+          "label": "Landmark 分析",
+          "url": "https://jikeyan.cn/glossary/landmark-analysis/"
+        },
+        {
+          "label": "竞争风险 Fine-Gray",
+          "url": "https://jikeyan.cn/glossary/fine-gray-competing-risks/"
+        },
+        {
+          "label": "Mantel-Haenszel 分层检验",
+          "url": "https://jikeyan.cn/glossary/mantel-haenszel/"
+        },
+        {
+          "label": "人年 Person-years",
+          "url": "https://jikeyan.cn/glossary/person-years/"
+        },
+        {
+          "label": "似然比检验",
+          "url": "https://jikeyan.cn/glossary/likelihood-ratio/"
+        },
+        {
+          "label": "样本量与失访校正",
+          "url": "https://jikeyan.cn/glossary/sample-size-dropout/"
+        },
+        {
+          "label": "把握度 Power 分析",
+          "url": "https://jikeyan.cn/glossary/power-analysis/"
+        },
+        {
+          "label": "时依 Cox 模型",
+          "url": "https://jikeyan.cn/glossary/time-dependent-cox/"
+        },
+        {
+          "label": "限制性立方样条",
+          "url": "https://jikeyan.cn/glossary/restricted-cubic-spline/"
+        },
+        {
+          "label": "Breslow-Day 一致性检验",
+          "url": "https://jikeyan.cn/glossary/breslow-day/"
+        },
+        {
+          "label": "Kaplan-Meier 与 Log-Rank 方法页",
+          "url": "https://jikeyan.cn/stats/kaplan-meier-logrank/"
+        },
+        {
+          "label": "Cox 回归方法页",
+          "url": "https://jikeyan.cn/stats/cox-regression/"
+        },
+        {
+          "label": "优效/非劣效样本量方法页",
+          "url": "https://jikeyan.cn/stats/sample-size-superiority-noninferiority/"
+        },
+        {
+          "label": "Kaplan-Meier 在线工具",
+          "url": "https://jikeyan.cn/tools/kaplan-meier-estimator/"
+        },
+        {
+          "label": "样本量在线工具",
+          "url": "https://jikeyan.cn/tools/sample-size-estimator/"
+        },
+        {
+          "label": "生存分析 Log-Rank 计算器",
+          "url": "https://jikeyan.cn/calculators/survival-logrank/"
+        },
+        {
+          "label": "样本量估计入门指南",
+          "url": "https://jikeyan.cn/guides/sample-size-estimation-primer/"
+        },
+        {
+          "label": "生存分析术语与句式",
+          "url": "https://jikeyan.cn/phrases/survival-kaplan-meier-cox/"
+        }
+      ]
+    },
+    {
+      "topic": "七语种本地化页面",
+      "links": [
+        {
+          "label": "EN · Kaplan-Meier",
+          "url": "https://jikeyan.cn/en/glossary/kaplan-meier/"
+        },
+        {
+          "label": "EN · Cox 比例风险",
+          "url": "https://jikeyan.cn/en/glossary/cox-proportional-hazards/"
+        },
+        {
+          "label": "EN · Log-Rank",
+          "url": "https://jikeyan.cn/en/glossary/log-rank-test/"
+        },
+        {
+          "label": "EN · 中位生存期",
+          "url": "https://jikeyan.cn/en/glossary/survival-median/"
+        },
+        {
+          "label": "EN · 生存分析计算器",
+          "url": "https://jikeyan.cn/en/calculators/survival-logrank/"
+        },
+        {
+          "label": "JA · Kaplan-Meier",
+          "url": "https://jikeyan.cn/ja/glossary/kaplan-meier/"
+        },
+        {
+          "label": "JA · Cox 比例风险",
+          "url": "https://jikeyan.cn/ja/glossary/cox-proportional-hazards/"
+        },
+        {
+          "label": "JA · Log-Rank",
+          "url": "https://jikeyan.cn/ja/glossary/log-rank-test/"
+        },
+        {
+          "label": "JA · 中位生存期",
+          "url": "https://jikeyan.cn/ja/glossary/survival-median/"
+        },
+        {
+          "label": "JA · 生存分析计算器",
+          "url": "https://jikeyan.cn/ja/calculators/survival-logrank/"
+        },
+        {
+          "label": "KO · Kaplan-Meier",
+          "url": "https://jikeyan.cn/ko/glossary/kaplan-meier/"
+        },
+        {
+          "label": "KO · Cox 比例风险",
+          "url": "https://jikeyan.cn/ko/glossary/cox-proportional-hazards/"
+        },
+        {
+          "label": "KO · Log-Rank",
+          "url": "https://jikeyan.cn/ko/glossary/log-rank-test/"
+        },
+        {
+          "label": "KO · 中位生存期",
+          "url": "https://jikeyan.cn/ko/glossary/survival-median/"
+        },
+        {
+          "label": "KO · 生存分析计算器",
+          "url": "https://jikeyan.cn/ko/calculators/survival-logrank/"
+        },
+        {
+          "label": "ES · Kaplan-Meier",
+          "url": "https://jikeyan.cn/es/glossary/kaplan-meier/"
+        },
+        {
+          "label": "ES · Cox 比例风险",
+          "url": "https://jikeyan.cn/es/glossary/cox-proportional-hazards/"
+        },
+        {
+          "label": "ES · Log-Rank",
+          "url": "https://jikeyan.cn/es/glossary/log-rank-test/"
+        },
+        {
+          "label": "ES · 中位生存期",
+          "url": "https://jikeyan.cn/es/glossary/survival-median/"
+        },
+        {
+          "label": "ES · 生存分析计算器",
+          "url": "https://jikeyan.cn/es/calculators/survival-logrank/"
+        },
+        {
+          "label": "DE · Kaplan-Meier",
+          "url": "https://jikeyan.cn/de/glossary/kaplan-meier/"
+        },
+        {
+          "label": "DE · Cox 比例风险",
+          "url": "https://jikeyan.cn/de/glossary/cox-proportional-hazards/"
+        },
+        {
+          "label": "DE · Log-Rank",
+          "url": "https://jikeyan.cn/de/glossary/log-rank-test/"
+        },
+        {
+          "label": "DE · 中位生存期",
+          "url": "https://jikeyan.cn/de/glossary/survival-median/"
+        },
+        {
+          "label": "DE · 生存分析计算器",
+          "url": "https://jikeyan.cn/de/calculators/survival-logrank/"
+        },
+        {
+          "label": "FR · Kaplan-Meier",
+          "url": "https://jikeyan.cn/fr/glossary/kaplan-meier/"
+        },
+        {
+          "label": "FR · Cox 比例风险",
+          "url": "https://jikeyan.cn/fr/glossary/cox-proportional-hazards/"
+        },
+        {
+          "label": "FR · Log-Rank",
+          "url": "https://jikeyan.cn/fr/glossary/log-rank-test/"
+        },
+        {
+          "label": "FR · 中位生存期",
+          "url": "https://jikeyan.cn/fr/glossary/survival-median/"
+        },
+        {
+          "label": "FR · 生存分析计算器",
+          "url": "https://jikeyan.cn/fr/calculators/survival-logrank/"
+        },
+        {
+          "label": "PT · Kaplan-Meier",
+          "url": "https://jikeyan.cn/pt/glossary/kaplan-meier/"
+        },
+        {
+          "label": "PT · Cox 比例风险",
+          "url": "https://jikeyan.cn/pt/glossary/cox-proportional-hazards/"
+        },
+        {
+          "label": "PT · Log-Rank",
+          "url": "https://jikeyan.cn/pt/glossary/log-rank-test/"
+        },
+        {
+          "label": "PT · 中位生存期",
+          "url": "https://jikeyan.cn/pt/glossary/survival-median/"
+        },
+        {
+          "label": "PT · 生存分析计算器",
+          "url": "https://jikeyan.cn/pt/calculators/survival-logrank/"
+        }
+      ]
+    }
+  ]
+}
